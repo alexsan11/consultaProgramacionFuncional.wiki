@@ -57,7 +57,7 @@ __integral 1__
 
 ![image](https://github.com/alexsan11/ConsultaProgramacion/assets/115738993/04f4301e-98a0-41d0-82d3-86ed6a523102)
 
-* creamos una variable donde podamos almacenar el resultado de la funcion integracion donde mandamos los 3 parametros
+* creamos una variable donde invocamos a la función integración y almacenamos el resultado.
 
  la salida  7.333333333333333
 
